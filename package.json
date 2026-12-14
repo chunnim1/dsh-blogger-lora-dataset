@@ -1,0 +1,25 @@
+{
+  "name": "dsh-blogger-lora-dataset",
+  "version": "1.0.0",
+  "description": "DSH bundle plugin that ships the blogger-lora-dataset skill: turn a blogger's text posts into a 100+ round LoRA/SFT dialogue dataset (OpenAI messages JSONL) without downloading media.",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "cordis.patch.yml",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chunnim1/dsh-blogger-lora-dataset.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
